@@ -162,7 +162,7 @@ export const projects: Project[] = [
   {
     id: "async-document-processing",
     title: "Asynchronous Document Processing System",
-    badge: "Out of Service(Free tier end)",
+    badge: "Deployed",
     description:
       "Extract information from document/pdf asynchronously using background workers",
     image: "/doc-processor.jpeg",
