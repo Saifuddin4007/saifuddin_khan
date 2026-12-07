@@ -172,16 +172,16 @@ export default function ResumePage() {
         </div>
       </section>
 
-      {/* Download
+      Download
       <div className="mt-14 flex justify-center border-t border-base-content/10 pt-10">
         <a
-          href="/resume.pdf"
+          href="/Saifuddin_Khan_Resume.pdf"
           download="Saifuddin_Khan_Resume.pdf"
           className="btn btn-primary rounded-lg px-8 font-semibold"
         >
           <FaDownload /> Download Resume
         </a>
-      </div> */}
+      </div>
     </div>
   );
 }
